@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  color: #1b2a4a;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Header */
+header {
+  background-color: #111;
+  color: #fff;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 15px 40px;
+}
+
+nav img {
+  width: 100px;
+}
+
+.recherche {
+  position: relative;
+  flex: 1;
+  max-width: 480px;
+}
+
+.recherche input {
+  width: 100%;
+  padding: 10px 40px 10px 15px;
+  border-radius: 6px;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+}
+
+.recherche i {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.btn-connexion,
+.btn-inscription {
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+.btn-connexion {
+  background-color: #fff;
+  color: #111;
+}
+
+.btn-inscription {
+  background-color: #8bd450;
+  color: #fff;
+}
+
+/* Hero */
+.hero {
+  background-image: url("image/bg-header.png");
+  background-size: cover;
+  background-position: center;
+  min-height: 450px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 15px;
+  padding: 40px 20px;
+}
+
+.hero h1 {
+  text-transform: uppercase;
+  font-size: 2.5rem;
+}
+
+.hero p {
+  text-transform: uppercase;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #fff;
+  color: #111;
+  border-radius: 6px;
+  font-weight: 600;
+}

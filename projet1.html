@@ -1,15 +1,186 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-   <title>Klivio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Klivio - Formations en ligne sur le développement personnel</title>
+  <meta name="description" content="Klivio, la plateforme de formations en ligne pour progresser : parler en public, gérer le stress, travailler en équipe et gérer son temps.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<img src="image/logo.png" alt="logo">
-<h1>Klivio, l’allié de votre progression</h1>
-<button>connexion</button>
-<button>inscription</button>
-<button>en savoir plus</button>
-<h2>Les formations populaires</h2>
+  <header>
+    <nav>
+      <img src="image/logo.png" alt="Klivio">
+      <a href="#">Les formations</a>
+      <div class="recherche">
+        <input type="search" placeholder="Rechercher" aria-label="Rechercher une formation">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+      <a href="#" class="btn-connexion">Connexion</a>
+      <a href="#" class="btn-inscription">Inscription</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Klivio, l'allié de votre progression</h1>
+      <p>Les meilleures formations sur le développement personnel</p>
+      <a href="#" class="btn">En savoir plus</a>
+    </section>
+
+    <section class="populaires">
+      <h2>Les formations populaires</h2>
+      <ul class="cartes">
+        <li>
+          <div class="visuel">
+            <img src="image/img-course.png" alt="Formation : parler en public">
+            <p class="prix">15,99 € <del>60 €</del></p>
+          </div>
+          <h3>Parler en public</h3>
+        </li>
+        <li>
+          <div class="visuel">
+            <img src="image/img-course.png" alt="Formation : gérer le stress">
+            <p class="prix">15,99 € <del>60 €</del></p>
+          </div>
+          <h3>Gérer le stress</h3>
+        </li>
+        <li>
+          <div class="visuel">
+            <img src="image/img-course.png" alt="Formation : travailler en équipe">
+            <p class="prix">15,99 € <del>60 €</del></p>
+          </div>
+          <h3>Travailler en équipe</h3>
+        </li>
+        <li>
+          <div class="visuel">
+            <img src="image/img-course.png" alt="Formation : gérer son temps">
+            <p class="prix">15,99 € <del>60 €</del></p>
+          </div>
+          <h3>Gérer son temps</h3>
+        </li>
+      </ul>
+      <a href="#" class="btn">Voir plus de formations</a>
+    </section>
+
+    <section class="recentes">
+      <h2>Les formations récentes</h2>
+      <ul class="cartes">
+        <li>
+          <div class="visuel">
+            <img src="image/img-course.png" alt="Formation : mieux communiquer">
+            <p class="prix">15,99 € <del>60 €</del></p>
+          </div>
+          <h3>Mieux communiquer</h3>
+          <p class="auteur">Julien Martel | Coach en comm.</p>
+          <div class="etoiles" aria-label="5 étoiles sur 5">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p>Améliorez vos échanges et votre impact relationnel</p>
+        </li>
+        <li>
+          <div class="visuel">
+            <img src="image/img-course.png" alt="Formation : maîtriser ses émotions">
+            <p class="prix">15,99 € <del>60 €</del></p>
+          </div>
+          <h3>Maîtriser ses émotions</h3>
+          <p class="auteur">Amel Benali | Psy. du travail</p>
+          <div class="etoiles" aria-label="5 étoiles sur 5">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p>Développez calme et intelligence émotionnelle</p>
+        </li>
+        <li>
+          <div class="visuel">
+            <img src="image/img-course.png" alt="Formation : résoudre les problèmes">
+            <p class="prix">15,99 € <del>60 €</del></p>
+          </div>
+          <h3>Résoudre les problèmes</h3>
+          <p class="auteur">Thomas Rivière | Expert</p>
+          <div class="etoiles" aria-label="4 étoiles sur 5">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star vide"></i>
+          </div>
+          <p>Analysez, décidez et trouvez des solutions durables</p>
+        </li>
+        <li>
+          <div class="visuel">
+            <img src="image/img-course.png" alt="Formation : leadership positif">
+            <p class="prix">15,99 € <del>60 €</del></p>
+          </div>
+          <h3>Leadership positif</h3>
+          <p class="auteur">Marc Nguyen | Consultant</p>
+          <div class="etoiles" aria-label="4 étoiles sur 5">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star vide"></i>
+          </div>
+          <p>Inspirez, motivez et fédérez votre équipe</p>
+        </li>
+      </ul>
+      <a href="#" class="btn">Voir plus de formations</a>
+    </section>
+
+    <section class="avis">
+      <h2>Avis clients</h2>
+      <div class="avis-liste">
+        <article>
+          <img src="image/juliette.png" alt="Portrait de Juliette">
+          <h3>Juliette</h3>
+          <div class="etoiles" aria-label="5 étoiles sur 5">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p>J'ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets pratiques qui m'ont permis d'appliquer immédiatement les notions. L'interface est claire et la progression est motivante — parfait pour se former en autonomie.</p>
+        </article>
+        <article>
+          <img src="image/camille.png" alt="Portrait de Camille">
+          <h3>Camille</h3>
+          <div class="etoiles" aria-label="5 étoiles sur 5">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p>Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser rapidement.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="avantages">
+      <div>
+        <h2>Les avantages Klivio</h2>
+        <ul>
+          <li><i class="fa-solid fa-arrow-trend-up"></i> Suivi de sa progression</li>
+          <li><i class="fa-solid fa-pen"></i> Exercices et QCM pour la mise en pratique</li>
+          <li><i class="fa-solid fa-download"></i> Possibilité de télécharger/imprimer les formations</li>
+          <li><i class="fa-regular fa-star"></i> Contenu qualitatif et vérifié</li>
+          <li><i class="fa-regular fa-clock"></i> Suivi en autonomie, 24h/24, 7j/7</li>
+          <li><i class="fa-regular fa-comment"></i> Espaces d'échanges dédiés pour poser ses questions sur les formations</li>
+        </ul>
+      </div>
+      <img src="image/avantages.png" alt="Femme souriante travaillant sur son ordinateur portable">
+    </section>
+  </main>
 </body>
 </html>
