@@ -1,0 +1,934 @@
+/* ================= BASE ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #151f32;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+button, input {
+    font-family: inherit;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ================= HEADER ================= */
+header {
+    background-color: #151f32;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    height: 74px;
+    padding: 0 5.7%;
+}
+
+nav img {
+    width: 80px;
+}
+
+nav a {
+    color: white;
+    font-size: 14px;
+}
+
+.recherche {
+    display: flex;
+    align-items: center;
+    border: 1px solid white;
+    border-radius: 6px;
+    width: 432px;
+    height: 36px;
+    padding: 0 16px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.recherche input {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    width: 100%;
+    font-size: 14px;
+}
+
+.recherche input::placeholder {
+    color: white;
+}
+
+.recherche i {
+    color: white;
+    font-size: 18px;
+}
+
+.btn-connexion,
+.btn-inscription {
+    width: 118px;
+    height: 36px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #151f32;
+    cursor: pointer;
+}
+
+.btn-connexion {
+    background-color: white;
+    margin-right: 17px;
+}
+
+.btn-inscription {
+    background: linear-gradient(to right, #45d68d, #16b6d4);
+    text-transform: capitalize;
+}
+
+/* ================= HERO ================= */
+.hero {
+    height: 403px;
+    background-image:
+        linear-gradient(
+            to right,
+            rgba(69, 214, 141, 0.8),
+            rgba(22, 182, 212, 0.8)
+        ),
+        url("image/bg-header.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.hero p {
+    font-size: 18px;
+    text-transform: uppercase;
+    color: black;
+    margin-bottom: 20px;
+}
+
+.hero .btn {
+    display: inline-block;
+    background-color: white;
+    color: #151f32;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* ================= FORMATIONS POPULAIRES ================= */
+.populaires {
+    background-color: white;
+    padding: 38px 4.4% 46px;
+}
+
+.populaires h2 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 44px;
+}
+
+.populaires .cartes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    list-style: none;
+    gap: 20px;
+}
+
+.populaires .cartes li {
+    width: 276px;
+    max-width: 100%;
+}
+
+.populaires .visuel {
+    position: relative;
+    background-color: #3bd481;
+    width: 100%;
+    height: 188px;
+    margin-bottom: 22px;
+}
+
+.populaires .visuel img {
+    display: none;
+}
+
+.populaires .prix {
+    position: absolute;
+    bottom: -14px;
+    right: 10px;
+    background-color: #151f32;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 17px;
+    font-weight: 700;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+}
+
+.populaires .prix del {
+    font-size: 11px;
+    font-weight: 400;
+    margin-left: 3px;
+}
+
+.populaires h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    padding-left: 13px;
+}
+
+.populaires li > p {
+    font-size: 14px;
+    line-height: 1.2;
+    padding-left: 13px;
+}
+
+.populaires .auteur {
+    margin-bottom: 6px;
+}
+
+.populaires .etoiles {
+    display: flex;
+    gap: 3px;
+    color: #ffc400;
+    font-size: 18px;
+    margin-bottom: 8px;
+    padding-left: 13px;
+}
+
+.populaires .etoiles .vide {
+    color: #ffecad;
+}
+
+.populaires .btn {
+    display: block;
+    width: fit-content;
+    margin: 38px auto 0;
+    background-color: #151f32;
+    color: white;
+    padding: 10px 24px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* ================= FORMATIONS RÉCENTES ================= */
+.recentes {
+    background-color: #151f32;
+    color: white;
+    padding: 40px 5.7% 45px;
+}
+
+.recentes h2 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 44px;
+}
+
+.recentes .cartes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    list-style: none;
+    gap: 20px;
+}
+
+.recentes .cartes li {
+    width: 276px;
+    max-width: 100%;
+}
+
+.recentes .visuel {
+    position: relative;
+    background-color: #3bd481;
+    width: 100%;
+    height: 188px;
+    margin-bottom: 22px;
+}
+
+.recentes .visuel img {
+    display: none;
+}
+
+.recentes .prix {
+    position: absolute;
+    bottom: -14px;
+    right: 10px;
+    background-color: white;
+    color: #151f32;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.recentes .prix del {
+    font-size: 11px;
+    font-weight: 400;
+    margin-left: 3px;
+}
+
+.recentes h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    padding-left: 13px;
+}
+
+.recentes li > p {
+    font-size: 14px;
+    line-height: 1.2;
+    padding-left: 13px;
+}
+
+.recentes .auteur {
+    margin-bottom: 6px;
+}
+
+.recentes .etoiles {
+    display: flex;
+    gap: 3px;
+    color: #ffc400;
+    font-size: 18px;
+    margin-bottom: 8px;
+    padding-left: 13px;
+}
+
+.recentes .etoiles .vide {
+    color: #625a32;
+}
+
+.recentes .btn {
+    display: block;
+    width: fit-content;
+    margin: 38px auto 0;
+    background-color: white;
+    color: #151f32;
+    padding: 10px 24px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* ================= AVIS ================= */
+.avis {
+    background-color: white;
+    padding: 20px 9.2% 120px;
+}
+
+.avis h2 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+
+.avis-liste {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.avis article {
+    width: 50%;
+}
+
+.avis article img {
+    width: 126px;
+    height: 126px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.avis h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.avis .etoiles {
+    display: flex;
+    gap: 3px;
+    color: #ffc400;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.avis article p {
+    font-size: 14px;
+    line-height: 27px;
+    color: #333333;
+}
+
+/* ================= AVANTAGES ================= */
+.avantages {
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 68px 6%;
+    gap: 40px;
+}
+
+.avantages > div {
+    flex: 1;
+}
+
+.avantages h2 {
+    font-size: 36px;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: #151f32;
+    margin-bottom: 44px;
+}
+
+.avantages ul {
+    list-style: none;
+}
+
+.avantages li {
+    display: flex;
+    align-items: flex-start;
+    gap: 35px;
+    font-size: 22px;
+    line-height: 26px;
+    color: #333333;
+    margin-bottom: 15px;
+}
+
+.avantages li i {
+    color: #3bd481;
+    font-size: 22px;
+    width: 24px;
+    flex-shrink: 0;
+    text-align: center;
+    margin-top: 2px;
+}
+
+.avantages > img {
+    width: 49.2%;
+    height: auto;
+    display: block;
+}
+
+/* ================= DEVENIR AUTEUR ================= */
+.devenir-auteur {
+    background-color: #3bd481;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 68px 5.7%;
+    gap: 5%;
+}
+
+.devenir-auteur > img {
+    width: 47.5%;
+    height: auto;
+    display: block;
+}
+
+.devenir-auteur > div {
+    width: 47.5%;
+}
+
+.devenir-auteur h2 {
+    font-size: 36px;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: #151f32;
+    margin-bottom: 30px;
+    line-height: 1.2;
+    max-width: 550px;
+}
+
+.devenir-auteur ul {
+    list-style: none;
+}
+
+.devenir-auteur li {
+    display: flex;
+    align-items: flex-start;
+    gap: 35px;
+    font-size: 22px;
+    line-height: 26px;
+    margin-bottom: 15px;
+}
+
+.devenir-auteur li i {
+    color: white;
+    font-size: 22px;
+    width: 24px;
+    flex-shrink: 0;
+    margin-top: 3px;
+}
+
+/* ================= À PROPOS ================= */
+.a-propos {
+    display: flex;
+    min-height: 660px;
+}
+
+.a-propos-texte {
+    width: 50%;
+    background-color: #f2f2f2;
+    padding: 60px 5.7%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.a-propos-texte h2 {
+    font-size: 36px;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: #151f32;
+    margin-bottom: 30px;
+}
+
+.a-propos-texte p {
+    font-size: 16px;
+    line-height: 26px;
+    color: #151f32;
+    white-space: pre-line;
+}
+
+.a-propos-logo {
+    width: 50%;
+    background-color: #151f32;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.a-propos-logo img {
+    width: 53%;
+    height: auto;
+}
+
+/* ================= CONTACT ================= */
+.contact {
+    background-color: white;
+    padding: 45px 0 64px;
+    border-bottom: 13px solid;
+    border-image: linear-gradient(to right, #3bd481, #169de5) 1;
+}
+
+.contact h2 {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 900;
+    color: #151f32;
+    text-transform: uppercase;
+    margin-bottom: 26px;
+}
+
+.contact-ligne {
+    width: 292px;
+    height: 2px;
+    background-color: #a6e5cb;
+    margin: 0 auto 44px;
+}
+
+.contact-form {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.contact-champs {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 46px;
+}
+
+.contact-champs input {
+    width: 45%;
+    height: 38px;
+    background-color: #151f32;
+    color: white;
+    border: none;
+    padding: 0 15px;
+    font-size: 13px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.contact-form textarea {
+    display: block;
+    width: 100%;
+    height: 163px;
+    background-color: #151f32;
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 13px;
+    font-family: 'Montserrat', sans-serif;
+    resize: none;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: white;
+    opacity: 1;
+}
+
+.contact-form button {
+    display: block;
+    width: 293px;
+    height: 38px;
+    margin: 45px auto 0;
+    background-color: #3bd481;
+    color: #151f32;
+    border: none;
+    border-radius: 5px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    background-color: #151f32;
+    color: white;
+    padding: 75px 5.3% 105px;
+    font-size: 13px;
+}
+
+.footer-haut {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-logo {
+    width: 35.8%;
+}
+
+.footer-logo img {
+    width: 205px;
+    height: auto;
+    display: block;
+}
+
+.footer-mentions {
+    width: 16%;
+    padding-top: 12px;
+}
+
+.footer h3 {
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.footer-mentions a {
+    display: block;
+    color: white;
+    font-size: 13px;
+    line-height: 20px;
+}
+
+.footer-coordonnees {
+    flex: 1;
+    padding-top: 12px;
+}
+
+.footer-coordonnees p {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    line-height: 20px;
+    margin-bottom: 5px;
+}
+
+.footer-coordonnees i {
+    font-size: 17px;
+    width: 20px;
+    text-align: center;
+    color: white;
+}
+
+.footer-boutons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 10px;
+}
+
+.footer-connexion,
+.footer-inscription {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 108px;
+    height: 33px;
+    border-radius: 5px;
+    font-size: 13px;
+    color: #151f32;
+}
+
+.footer-connexion {
+    background-color: white;
+}
+
+.footer-inscription {
+    background: linear-gradient(to right, #3bd481, #16b6d4);
+}
+
+.footer-ligne {
+    width: 100%;
+    height: 2px;
+    background-color: #3bd481;
+    margin-top: 24px;
+    margin-bottom: 22px;
+}
+
+.footer-bas {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-bas p {
+    font-size: 13px;
+}
+
+.footer-reseaux {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin-top: 8px;
+}
+
+.footer-reseaux span {
+    font-size: 13px;
+    margin-right: 3px;
+}
+
+.footer-reseaux a {
+    color: white;
+    font-size: 25px;
+}
+
+/* ============================================================
+   RESPONSIVE : toujours tout en bas du fichier
+   ============================================================ */
+
+/* ---------- TABLETTE ---------- */
+@media (max-width: 1024px) {
+    .populaires .cartes,
+    .recentes .cartes {
+        justify-content: center;
+    }
+
+    .avantages,
+    .devenir-auteur {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .avantages > img,
+    .devenir-auteur > img,
+    .devenir-auteur > div {
+        width: 100%;
+    }
+
+    .avantages > img {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    .footer-haut {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .footer-logo,
+    .footer-mentions {
+        width: 45%;
+    }
+}
+
+/* ---------- TÉLÉPHONE ---------- */
+@media (max-width: 768px) {
+
+    /* Header */
+    nav {
+        flex-wrap: wrap;
+        height: auto;
+        padding: 12px 5%;
+        gap: 12px;
+        justify-content: space-between;
+    }
+
+    .recherche {
+        order: 3;
+        width: 100%;
+        margin: 0;
+    }
+
+    .btn-connexion,
+    .btn-inscription {
+        width: 100px;
+    }
+
+    .btn-connexion {
+        margin-right: 8px;
+    }
+
+    /* Hero */
+    .hero {
+        height: auto;
+        min-height: 320px;
+        padding: 40px 5%;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    /* Cartes : une par ligne */
+    .populaires .cartes li,
+    .recentes .cartes li {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .populaires h2,
+    .recentes h2,
+    .avis h2 {
+        font-size: 26px;
+        margin-bottom: 30px;
+    }
+
+    /* Avis */
+    .avis {
+        padding: 20px 5% 60px;
+    }
+
+    .avis-liste {
+        flex-direction: column;
+    }
+
+    .avis article {
+        width: 100%;
+    }
+
+    /* Avantages / Devenir auteur */
+    .avantages,
+    .devenir-auteur {
+        padding: 40px 5%;
+        gap: 30px;
+    }
+
+    .avantages h2,
+    .devenir-auteur h2,
+    .a-propos-texte h2,
+    .contact h2 {
+        font-size: 26px;
+    }
+
+    .avantages li,
+    .devenir-auteur li {
+        font-size: 17px;
+        line-height: 1.4;
+        gap: 15px;
+    }
+
+    /* À propos */
+    .a-propos {
+        flex-direction: column;
+        min-height: 0;
+    }
+
+    .a-propos-texte,
+    .a-propos-logo {
+        width: 100%;
+    }
+
+    .a-propos-texte {
+        padding: 40px 5%;
+    }
+
+    .a-propos-logo {
+        padding: 40px 0;
+    }
+
+    .a-propos-logo img {
+        width: 50%;
+        max-width: 220px;
+    }
+
+    /* Contact */
+    .contact-form {
+        width: 90%;
+    }
+
+    .contact-champs {
+        flex-direction: column;
+        gap: 20px;
+        margin-bottom: 20px;
+    }
+
+    .contact-champs input {
+        width: 100%;
+    }
+
+    .contact-form button {
+        width: 100%;
+        max-width: 293px;
+    }
+
+    .contact-ligne {
+        width: 60%;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 50px 5% 60px;
+    }
+
+    .footer-haut {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer-logo,
+    .footer-mentions,
+    .footer-coordonnees {
+        width: 100%;
+        padding-top: 0;
+    }
+
+    .footer-boutons {
+        flex-direction: row;
+    }
+
+    .footer-bas {
+        flex-direction: column;
+        gap: 20px;
+    }
+}
