@@ -1,5 +1,4 @@
-/* ================= BASE ================= */
-* {
+ *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -23,7 +22,7 @@ a {
     text-decoration: none;
 }
 
-/* ================= HEADER ================= */
+
 header {
     background-color: #151f32;
 }
@@ -94,8 +93,6 @@ nav a {
     background: linear-gradient(to right, #45d68d, #16b6d4);
     text-transform: capitalize;
 }
-
-/* ================= HERO ================= */
 .hero {
     height: 403px;
     background-image:
@@ -136,8 +133,6 @@ nav a {
     border-radius: 6px;
     font-size: 14px;
 }
-
-/* ================= FORMATIONS POPULAIRES ================= */
 .populaires {
     background-color: white;
     padding: 38px 4.4% 46px;
@@ -233,8 +228,6 @@ nav a {
     border-radius: 5px;
     font-size: 14px;
 }
-
-/* ================= FORMATIONS RÉCENTES ================= */
 .recentes {
     background-color: #151f32;
     color: white;
@@ -330,8 +323,6 @@ nav a {
     border-radius: 5px;
     font-size: 14px;
 }
-
-/* ================= AVIS ================= */
 .avis {
     background-color: white;
     padding: 20px 9.2% 120px;
@@ -381,8 +372,6 @@ nav a {
     line-height: 27px;
     color: #333333;
 }
-
-/* ================= AVANTAGES ================= */
 .avantages {
     background-color: #f2f2f2;
     display: flex;
@@ -433,7 +422,6 @@ nav a {
     display: block;
 }
 
-/* ================= DEVENIR AUTEUR ================= */
 .devenir-auteur {
     background-color: #3bd481;
     display: flex;
@@ -484,7 +472,7 @@ nav a {
     margin-top: 3px;
 }
 
-/* ================= À PROPOS ================= */
+
 .a-propos {
     display: flex;
     min-height: 660px;
@@ -527,7 +515,6 @@ nav a {
     height: auto;
 }
 
-/* ================= CONTACT ================= */
 .contact {
     background-color: white;
     padding: 45px 0 64px;
@@ -605,7 +592,7 @@ nav a {
     cursor: pointer;
 }
 
-/* ================= FOOTER ================= */
+
 .footer {
     background-color: #151f32;
     color: white;
@@ -723,55 +710,39 @@ nav a {
     font-size: 13px;
     margin-right: 3px;
 }
-
 .footer-reseaux a {
     color: white;
     font-size: 25px;
 }
-
-/* ============================================================
-   RESPONSIVE : toujours tout en bas du fichier
-   ============================================================ */
-
-/* ---------- TABLETTE ---------- */
 @media (max-width: 1024px) {
     .populaires .cartes,
     .recentes .cartes {
         justify-content: center;
     }
-
     .avantages,
     .devenir-auteur {
         flex-direction: column;
         align-items: stretch;
     }
-
     .avantages > img,
     .devenir-auteur > img,
     .devenir-auteur > div {
         width: 100%;
     }
-
     .avantages > img {
         max-width: 600px;
         margin: 0 auto;
     }
-
     .footer-haut {
         flex-wrap: wrap;
         gap: 30px;
     }
-
     .footer-logo,
     .footer-mentions {
         width: 45%;
     }
 }
-
-/* ---------- TÉLÉPHONE ---------- */
 @media (max-width: 768px) {
-
-    /* Header */
     nav {
         flex-wrap: wrap;
         height: auto;
@@ -795,7 +766,7 @@ nav a {
         margin-right: 8px;
     }
 
-    /* Hero */
+    
     .hero {
         height: auto;
         min-height: 320px;
@@ -809,8 +780,6 @@ nav a {
     .hero p {
         font-size: 15px;
     }
-
-    /* Cartes : une par ligne */
     .populaires .cartes li,
     .recentes .cartes li {
         width: 100%;
@@ -824,7 +793,7 @@ nav a {
         margin-bottom: 30px;
     }
 
-    /* Avis */
+    
     .avis {
         padding: 20px 5% 60px;
     }
@@ -837,7 +806,7 @@ nav a {
         width: 100%;
     }
 
-    /* Avantages / Devenir auteur */
+    
     .avantages,
     .devenir-auteur {
         padding: 40px 5%;
@@ -858,7 +827,7 @@ nav a {
         gap: 15px;
     }
 
-    /* À propos */
+  
     .a-propos {
         flex-direction: column;
         min-height: 0;
@@ -882,7 +851,7 @@ nav a {
         max-width: 220px;
     }
 
-    /* Contact */
+    
     .contact-form {
         width: 90%;
     }
@@ -906,7 +875,7 @@ nav a {
         width: 60%;
     }
 
-    /* Footer */
+    
     .footer {
         padding: 50px 5% 60px;
     }
